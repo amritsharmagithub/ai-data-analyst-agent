@@ -10,7 +10,7 @@ tutorial and adapted it to a telecom customer dataset.
 
 ## How it works
 
-1. Loaded 7,043 customer records into n8n.
+1. Loaded customer records into n8n.
 2. Connected Claude with clear rules: use only company data and never guess.
 3. Gave it two tools: a customer lookup and a churn and revenue calculator.
 4. Code calculates all numbers for charts and reports; the AI explains them.
