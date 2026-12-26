@@ -19,8 +19,7 @@ tutorial and adapted it to a telecom customer dataset.
 
 - Installed n8n on my own computer (Node.js)
 - Created an Anthropic API key and stored it securely inside n8n
-- Connected Claude Sonnet 4.6 as the AI model. I chose this version because newer
-  models did not work with my n8n version.
+- Connected Claude Sonnet 4.6 as the AI model.
 - Built three connected workflows: the chat assistant, a churn calculator, and a
   chart builder.
 - Exported the workflows to this repo and checked them for keys and personal data
