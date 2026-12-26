@@ -17,10 +17,8 @@ tutorial and adapted it to a telecom customer dataset.
 
 ## How I set it up
 
-- Installed n8n on my own computer (Node.js) and fixed an install error caused by a
-  missing Python package.
-- Created an Anthropic API key and stored it securely inside n8n, never in my files
-  or code.
+- Installed n8n on my own computer (Node.js)
+- Created an Anthropic API key and stored it securely inside n8n
 - Connected Claude Sonnet 4.6 as the AI model. I chose this version because newer
   models did not work with my n8n version.
 - Built three connected workflows: the chat assistant, a churn calculator, and a
